@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade: Triângulo Mágico</title>
+    <link rel="stylesheet" href="/STYLES/style.css">
+</head>
+<body>
+    <nav>
+        <ul class="nav-abas">
+            <li><a href="#lados">Por Lados</a></li>
+            <li><a href="#angulos">Por Ângulos</a></li>
+            <li><a href="#formulas">Fórmulas</a></li>
+            <li><a href="#calculadora">Calculadora</a></li>
+            <li><a href="#curiosidades">Curiosidades</a></li>
+        </ul>
+    </nav>
+    <header>
+        <div class="geo_plan">
+            <hr>
+            <p>GEOMETRIA PLANA</p>
+            <hr>
+        </div>
+        <h1>Triângulos</h1>
+        <p class="subtitulo">Um <span>triângulo</span> é um polígono de três lados, três vértices e três ângulos internos. É a figura<br>geométrica plana mais simples e serve de base para toda a geometria plana e espacial.</p>
+    </header>
+    <main>
+        <section id="lados">
+            <div class="cabeçalho_seção">
+                <p class="seção">Seção 01</p>
+                <h2 class="titulo_seção">Classificação por Lados</h2>
+                <p class="descrição_seção">Os triângulos podem ser agrupados de acordo com o comprimento relativo de seus três lados.</p>
+            </div>
+            <div class="card-grid">
+ 
+                <div class="card">
+                    <div class="card_topo">
+                        <img src="/IMAGES/equilatero.png" alt="Equilátero" width="100px" height="100px">
+                    </div>
+                    <div class="card_conteudo">
+                        <h3 class="titulo_card">Equilátero</h3>
+                        <p class="descrição_card">Possui os três lados iguais e, consequentemente, ostrês ângulos iguais, cada um medindo 60°.</p>
+                        <ul class="lista_card">
+                            <li>3 lados iguais: a = b = c</li>
+                            <li>3 ângulos de 60°</li>
+                            <li>Alta simetria (3 eixos)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card_topo">
+                        <img src="/IMAGES/isosceles.png" alt="Isósceles" width="110px" height="110px">
+                    </div>
+                    <div class="card_conteudo">
+                        <h3 class="titulo_card">Isósceles</h3>
+                        <p class="descrição_card">Possui dois lados iguais (chamados lados oblíquosou pernas) e um terceiro lado diferente (base).</p>
+                        <ul class="lista_card">
+                            <li>2 lados iguais: a = b</li>
+                            <li>2 ângulos da base iguais</li>
+                            <li>1 eixo de simetria</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card_topo">
+                        <img src="/IMAGES/escaleno.png" alt="Escaleno" width="140px" height="140px">
+                    </div>
+                    <div class="card_conteudo">
+                        <h3 class="titulo_card">Escaleno</h3>
+                        <p class="descrição_card">Possui os três lados com medidas diferentes e, portanto, os três ângulos também são diferentes.</p>
+                        <ul class="lista_card">
+                            <li>3 lados diferentes: a ≠ b ≠ c</li>
+                            <li>3 ângulos diferentes</li>
+                            <li>Nenhum eixo de simetria</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="angulos">
+            <div class="cabeçalho_seção">
+                <p class="seção">Seção 02</p>
+                <h2 class="titulo_seção">Classificação por Ângulos</h2>
+                <p class="descrição_seção">A medida dos ângulos internos define outra forma de classificar um triângulo.</p>
+            </div>
+            <div class="card-grid">
+                <div class="card">
+                    <div class="card_topo">
+                        <img src="/IMAGES/acutangulo.png" alt="Acutângulo" width="110px" height="110px">
+                    </div>
+                    <div class="card_conteudo">
+                        <h3 class="titulo_card">Acutângulo</h3>
+                        <p class="descrição_card">Todos os três ângulos internos são agudos, ou seja, menores que 90°.</p>
+                        <ul class="lista_card">
+                            <li>3 lados diferentes: a ≠ b ≠ c</li>
+                            <li>3 ângulos diferentes</li>
+                            <li>Nenhum eixo de simetria</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card_topo">
+                        <img src="/IMAGES/retangulo.png" alt="Retângulo" width="140px" height="140px">
+                    </div>
+                    <div class="card_conteudo">
+                        <h3 class="titulo_card">Retângulo</h3>
+                        <p class="descrição_card">Possui exatamente um ângulo reto (90°). O lado oposto ao ângulo reto é a hipotenusa.</p>
+                        <ul class="lista_card">
+                            <li>3 lados diferentes: a ≠ b ≠ c</li>
+                            <li>3 ângulos diferentes</li>
+                            <li>Nenhum eixo de simetria</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card_topo">
+                        <img src="/IMAGES/obtusangulo.png" alt="Obtusângulo" width="140px" height="140px">
+                    </div>
+                    <div class="card_conteudo">
+                        <h3 class="titulo_card">Obtusângulo</h3>
+                        <p class="descrição_card">Possui exatamente um ângulo obtuso, ou seja, maior que 90° e menor que 180°.</p>
+                        <ul class="lista_card">
+                            <li>3 lados diferentes: a ≠ b ≠ c</li>
+                            <li>3 ângulos diferentes</li>
+                            <li>Nenhum eixo de simetria</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="formulas">
+            <div class="cabeçalho_seção">
+                <p class="seção">Seção 03</p>
+                <h2 class="titulo_seção">Fórmulas Básicas</h2>
+                <p class="descrição_seção">As principais expressões matemáticas para calcular medidas de triângulos.</p>
+            </div>
+            <div class="card-grid">
+ 
+                <div class="card_formula">
+                    <h3 class="titulo_formula">Área — Fórmula Geral</h3>
+                    <div class="formula">
+                        <h4>A = (b × h) / 2</h4>
+                    </div>
+                    <ul class="lista_formula">
+                        <li><span class="letra">A</span>= área do triângulo</li>
+                        <li><span class="letra">b</span>= comprimento da base</li>
+                        <li><span class="letra">h</span>= altura relativa à base</li>
+                    </ul>
+                </div>
+
+                <div class="card_formula">
+                    <h3 class="titulo_formula">Área — Fórmula de Herão</h3>
+                    <div class="formula">
+                        <h4>A = √(s(s−a)(s−b)(s−c))</h4>
+                    </div>
+                    <ul class="lista_formula">
+                        <li><span class="letra">s</span>= semiperímetro: (a+b+c)/2</li>
+                        <li><span class="letra">a, b, c</span>= comprimentos dos lados</li>
+                    </ul>
+                </div>
+
+                <div class="card_formula">
+                    <h3 class="titulo_formula">Área — Triângulo Equilátero</h3>
+                    <div class="formula">
+                        <h4>A = (a² · √3) / 4</h4>
+                    </div>
+                    <ul class="lista_formula">
+                        <li><span class="letra">A</span>= área do triângulo</li>
+                        <li><span class="letra">a</span>= comprimento do lado</li>
+                    </ul>
+                </div>
+
+                <div class="card_formula">
+                    <h3 class="titulo_formula">Perímetro</h3>
+                    <div class="formula">
+                        <h4>P = a + b + c</h4>
+                    </div>
+                    <ul class="lista_formula">
+                        <li><span class="letra">P</span>= perímetro total</li>
+                        <li><span class="letra">a, b, c</span>= comprimentos dos três lados</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="calculadora">
+            <div class="cabeçalho_seção">
+                <p class="seção">Seção 04</p>
+                <h2 class="titulo_seção">Calculadora Interativa</h2>
+                <p class="descrição_seção">Informe os dados do triângulo para calcular área e perímetro automaticamente.</p>
+            </div>
+            <div class="inputs_calc">
+                <div class="campo">
+                    <label for="base">Base (b)</label>
+                    <input type="number" id="base" placeholder="ex: 10"/>
+                </div>
+                <div class="campo">
+                    <label for="altura">Altura (h)</label>
+                    <input type="number" id="altura" placeholder="ex: 6"/>
+                </div>
+                <button onclick="calcularArea()">Calcular</button>
+            <p class="resultado" id="resultado"></p>
+            </div>
+            
+        </section>
+
+
+        <section id="curiosidades">
+            <div class="cabeçalho_seção">
+                <p class="seção">Seção 05</p>
+                <h2 class="titulo_seção">Curiosidades e Aplicações</h2>
+                <p class="descrição_seção">Os triângulos estão em toda parte — da engenharia ao design e à natureza.</p>
+            </div>
+            <div class="card-grid11">
+ 
+                <div class="card_curio">
+                    <h3 class="titulo_curio">Estruturas e Engenharia</h3>
+                    <p class="descrição_card">Pontes, telhados e treliças usam triângulos porque são as únicas figuras geométricas rígidas — um triângulo não se deforma quando uma força é aplicada em seus vértices.</p>
+                </div>
+
+                <div class="card_curio">
+                    <h3 class="titulo_curio">Computação Gráfica</h3>
+                    <p class="descrição_card">Qualquer superfície 3D em videogames e filmes de animação é formada por milhões de triângulos (polígonos). GPUs são otimizadas especificamente para renderizá-los.</p>
+                </div>
+
+                <div class="card_curio">
+                    <h3 class="titulo_curio1">Navegação e GPS</h3>
+                    <p class="descrição_card1">A triangulação é usada desde a antiguidade para determinar posições. Hoje, o GPS usa princípio semelhante com satélites para calcular localização com precisão de metros.</p>
+                </div>
+
+                <div class="card_curio">
+                    <h3 class="titulo_curio1">Arquitetura Histórica</h3>
+                    <p class="descrição_card1">A triangulação é usada desde a antiguidade para determinar posições. Hoje, o GPS usa princípio semelhante com satélites para calcular localização com precisão de metros.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <footer> 
+            <h4>Deixe seu Feedback</h4>
+            <form class="feedback">
+                <div class="campo">
+                    <label>Email</label>
+                    <input type="email" placeholder="Seu e-mail"/>
+                </div>
+                <div class="campo">
+                    <label>Sua opinião</label>
+                    <input class="opiniao" placeholder="Sugestões, dúvidas ou comentários…" id="opiniao"></input>
+                </div>
+                <button type="submit">Enviar feedback</button>
+            </form>
+            <div class="footer-info">
+                <span>© 2025 Enciclopédia Matemática · Triângulos</span>
+            </div>
+        </footer>
+    </main>
+    <script src="../SCRIPTS/scripts.js"></script>
+</body>
+</html>

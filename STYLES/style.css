@@ -1,0 +1,461 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+/*CONFIGURAÇÕES GERAIS*/
+* {
+    margin: 0;
+}
+
+body {
+    background-color: #F4E9D8;
+}
+
+
+
+/*NAVEGADOR*/
+nav {
+    background-color: #092540;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    width: 100%;
+}
+
+.nav-abas {
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+    display: flex;
+    list-style: none;
+}
+
+.nav-abas a {
+    color: #F4E9D8;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    text-decoration: none;
+    align-items: center;
+    gap: 8px;
+    transition: 0.2s;
+}
+
+.nav-abas a:hover {
+    border-bottom: 4px solid #C9A327B1;
+    padding-bottom: 12px;
+    color: #C9A227;
+}
+
+
+/*HEADER*/
+.geo_plan {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 150px;
+}
+
+.geo_plan p {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: #C9A227;
+}
+
+.geo_plan hr {
+    border: 0; 
+    height: 1px; 
+    background-color: #C9A327B1; 
+    width: 100px;
+    margin-top: 5px;
+    text-align: center;
+}
+
+h1 {
+    font-family: "Playfair Display", serif;
+    font-weight: 900;
+    letter-spacing: 2px;
+    font-size: 55px;
+    margin-top: 25px;
+    text-align: center;
+    color: #092540;
+}
+
+.degrade hr {
+    background: linear-gradient(
+        to right,
+        transparent 0%,
+        #D4AF37 35%,
+        #D4AF37 65%,
+        transparent 100%
+    );
+
+    height: 1px; 
+    background-color: #C9A327B1; 
+    width: 100px;
+    margin-top: 5px;
+    text-align: center;
+}
+
+.subtitulo {
+    font-family: "Inter", sans-serif;
+    font-weight: normal;
+    color: #7f600a;
+    letter-spacing: 1px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.subtitulo span {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 900;
+    color: #092540;
+}
+
+
+
+/*SEÇÕES LADO E ÂNGULO*/
+.seção {
+    width: 165px;
+    height: 40px;
+    background-color: #c9a3276d; 
+    color: #7f600a;
+    font-weight: 600;
+    font-size: 14px;
+    font-family: "Inter", sans-serif;
+    border-radius: 45px;
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+    position: relative;
+    z-index: 100;
+    margin: auto;
+    margin-top: 165px;
+}
+
+.titulo_seção {
+    color: #092540;
+    font-size: 25px;
+    font-family: "Playfair Display", serif;
+    font-weight: 800;
+    margin-top: 15px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.descrição_seção {
+    font-family: "Inter", sans-serif;
+    font-weight: normal;
+    color: #7f600a;
+    letter-spacing: 1px;
+    font-size: smaller;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.card-grid {
+    display: flex;
+    gap: 40px;
+    margin-top: 30px;
+    justify-content: center;
+}
+
+.card_topo {
+    height: 120px;
+    background: #DCE8F6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top-left-radius: 22px;
+    border-top-right-radius: 22px;
+    border-bottom: 2px solid #D9B24A;
+}
+
+.card {
+    width: 20%;
+    background: #F8F4EC;
+    border: 2px solid #D9B24A;
+    border-radius: 22px;
+    box-shadow: 0 8px 18px rgba(0,0,0,.08);
+}
+
+.titulo_card {
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+    color: #0B2A4A;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.card_conteudo {
+    box-sizing: border-box;
+    padding: 10px 15px;
+    text-align: center; 
+}
+
+.descrição_card {
+    font-weight: normal;
+    color: #7f600a;
+    letter-spacing: 1px;
+    font-size: smaller;
+    margin-top: 10px auto;
+}
+
+.lista_card {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.lista_card ul{
+    list-style: none;
+    padding: 0;
+}
+
+.lista_card li{
+    font-size: 14px;
+    color: #0B2A4A;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+}
+
+.lista_card li::before{
+    content: "◆";
+    color: #D4A017;
+    font-size: 15px;
+    margin-right: 5px;
+}
+
+
+
+/*SEÇÃO FÓRMULAS*/
+.card_formula {
+    width: 20%;
+    background: #F8F4EC;
+    border-left: 5px solid #D9B24A;
+    border-radius: 22px;
+    box-shadow: 0 8px 18px rgba(0,0,0,.08);
+}
+
+.titulo_formula {
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+    color: #0B2A4A;
+    text-align: center;
+    margin-top: 9px;
+}
+
+.formula {
+    font-size: 14px;
+    color: #6B4A2A;
+    margin-top: 5px;
+    text-align: center;
+    background-color: #c9a3273c;
+    height: 30px;
+    width: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 30px;
+    margin: 10px auto;
+}
+
+.lista_formula {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.lista_f ul{
+    list-style: none;
+    padding: 0;
+}
+
+.lista_formula li{
+    font-size: 14px;
+    color: #0B2A4A;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+}
+
+.lista_formula span{
+    color: #D4A017;
+    font-size: 15px;
+    margin-right: 15px;
+}
+
+
+
+/*SECÃO CURIOSIDADES*/ 
+.inputs_calc {
+    width: 66%;
+    background: #F8F4EC;
+    border: 1.5px solid #D9B24A;
+    border-radius: 16px;
+    padding: 24px 32px;
+    box-shadow: 0 8px 18px rgba(0,0,0,.08);
+    margin: 30px auto;
+    display: flex;
+    gap: 20px;
+} 
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo label {
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    color: #0B2A4A;
+    font-weight: 500;
+}
+
+.campo input {
+    width: 160px;
+    padding: 10px 12px;
+    border: 1.5px solid #D9B24A;
+    border-radius: 8px;
+    background-color: #F0EAD8;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    color: #0B2A4A;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.campo input:focus {
+    border-color: #C9A227;
+}
+
+button {
+    background-color: #092540;
+    color: #C9A227;
+    font-weight: 700;
+    border: 1.5px solid #D9B24A;
+    border-radius: 10px;
+    height: 38px;
+    margin-top: 20px;
+    width: 80px;
+}
+
+.resultado {
+    font-family: "Inter", sans-serif;
+    font-size: 15px;
+    color: #0B2A4A;
+    font-weight: 600;
+    margin-top: 30px;
+}
+
+
+
+/*SECÃO CURIOSIDADES*/
+.card-grid11 {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 30px;
+    align-items: center;
+}
+
+.card_curio {
+    width: 66%;
+    height: 80px;
+    background: #F8F4EC;
+    border-left: 5px solid #D9B24A;
+    border-radius: 10px;
+    box-shadow: 0 8px 18px rgba(0,0,0,.08);
+}
+
+.titulo_curio {
+    margin-left: 28px;
+    margin-top: 9px;
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    color: #0B2A4A;
+    margin-top: 9px;
+    margin-left: 28px;
+    margin-top: 9px;
+}
+
+.descrição_card {
+    margin-left: 30px;
+    margin-top: 9px;
+    font-weight: normal;
+    color: #7f600a;
+    letter-spacing: 1px;
+    font-size: smaller;
+    margin-top: 10px auto;
+    padding-right: 9px;
+}
+
+.titulo_curio1 {
+    margin-left: 28px;
+    margin-top: 9px;
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    color: #0B2A4A;
+    margin-top: 9px;
+}
+
+.descrição_card1 {
+    margin-left: 30px;
+    margin-top: 9px;
+    font-weight: normal;
+    color: #7f600a;
+    letter-spacing: 1px;
+    font-size: smaller;
+    margin-top: 10px auto;
+    padding-right: 9px;
+}
+
+
+
+/*FOOTER*/
+footer {
+    background-color: #6d5608;
+    width: auto;
+    margin-top: 165px;
+    padding-bottom: 8px;
+}
+
+footer h4{
+    color: #F8F4EC;
+    text-align: center;
+    padding-top: 20px;
+    font-family: "Playfair Display", serif;
+    font-size: 22px;
+    margin-top: 9px;
+}
+
+footer span {
+    color: #F8F4EC;
+    text-align: center;
+    padding-top: 20px;
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    margin-top: 9px;
+}
+
+.feedback {
+    width: 66%;
+    background: #F8F4EC;
+    border: 1.5px solid #D9B24A;
+    border-radius: 16px;
+    padding: 24px 32px;
+    box-shadow: 0 8px 18px rgba(0,0,0,.08);
+    margin: 30px auto;
+    display: flex;
+    gap: 20px;
+}
+
+.opiniao {
+    width: 250px;
+}
+
+.footer-info {
+    display: flex;
+    justify-content: center;
+}
+
