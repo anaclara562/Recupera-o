@@ -418,6 +418,9 @@ footer {
     width: auto;
     margin-top: 165px;
     padding-bottom: 8px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
 }
 
 footer h4{
@@ -455,7 +458,7 @@ footer span {
 }
 
 .footer-info {
-    display: flex;
-    justify-content: center;
+    display: inline-block;
+    text-align: center; 
 }
 
