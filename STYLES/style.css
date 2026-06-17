@@ -462,3 +462,131 @@ footer span {
     text-align: center; 
 }
 
+
+
+/* TABLET (até 1024px) */
+@media (max-width: 1024px) {
+
+    .nav-abas {
+        gap: 60px;
+    }
+
+    .card-grid {
+        flex-wrap: wrap;
+        padding: 0 20px;
+    }
+
+    .card {
+        width: 40%;
+    }
+
+    .card_formula {
+        width: 40%;
+    }
+
+    .inputs_calc {
+        width: 85%;
+    }
+
+    .card_curio {
+        width: 85%;
+    }
+
+    .feedback {
+        width: 85%;
+    }
+}
+
+
+/* MOBILE (até 600px) */
+@media (max-width: 600px) {
+
+    /* NAV */
+    .nav-abas {
+        gap: 20px;
+        flex-wrap: wrap;
+        padding: 0 10px;
+    }
+
+    .nav-abas a {
+        font-size: 14px;
+    }
+
+    /* HEADER */
+    h1 {
+        font-size: 34px;
+        padding: 0 15px;
+    }
+
+    .subtitulo {
+        padding: 0 20px;
+        font-size: 14px;
+    }
+
+    .geo_plan {
+        margin-top: 80px;
+    }
+
+    /* SEÇÕES */
+    .seção {
+        margin-top: 80px;
+    }
+
+    .card-grid {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 15px;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .card_formula {
+        width: 90%;
+    }
+
+    /* CALCULADORA */
+    .inputs_calc {
+        width: 90%;
+        flex-direction: column;
+        padding: 20px;
+        gap: 12px;
+    }
+
+    .campo input {
+        width: 100%;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .resultado {
+        text-align: center;
+        padding: 0 20px;
+    }
+
+    /* CURIOSIDADES */
+    .card_curio {
+        width: 90%;
+        height: auto;
+        padding-bottom: 12px;
+    }
+
+    /* FOOTER */
+    .feedback {
+        width: 90%;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .opiniao {
+        width: 100%;
+    }
+
+    footer h4 {
+        font-size: 18px;
+        padding: 0 15px;
+    }
+}
