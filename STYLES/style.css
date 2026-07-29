@@ -468,7 +468,13 @@ footer span {
 @media (max-width: 1024px) {
 
     .nav-abas {
-        gap: 60px;
+        gap: 20px;
+        flex-wrap: wrap;
+        padding: 0 10px;
+    }
+
+    .nav-abas a {
+        font-size: 18px;
     }
 
     .card-grid {
@@ -501,7 +507,6 @@ footer span {
 /* MOBILE (até 600px) */
 @media (max-width: 600px) {
 
-    /* NAV */
     .nav-abas {
         gap: 20px;
         flex-wrap: wrap;
@@ -512,7 +517,6 @@ footer span {
         font-size: 14px;
     }
 
-    /* HEADER */
     h1 {
         font-size: 34px;
         padding: 0 15px;
@@ -527,7 +531,6 @@ footer span {
         margin-top: 80px;
     }
 
-    /* SEÇÕES */
     .seção {
         margin-top: 80px;
     }
@@ -546,7 +549,6 @@ footer span {
         width: 90%;
     }
 
-    /* CALCULADORA */
     .inputs_calc {
         width: 90%;
         flex-direction: column;
@@ -567,14 +569,12 @@ footer span {
         padding: 0 20px;
     }
 
-    /* CURIOSIDADES */
     .card_curio {
         width: 90%;
         height: auto;
         padding-bottom: 12px;
     }
 
-    /* FOOTER */
     .feedback {
         width: 90%;
         flex-direction: column;
